@@ -1,0 +1,10 @@
+/target/
+*.exe
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.csv
+*.json.bak
+.DS_Store
+Thumbs.db
